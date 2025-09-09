@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Hamada Ibrahim</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body class="light-theme">
+    <!-- Fixed Header Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">Hamada Ibrahim</a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html#about" data-en="About" data-ar="عني">About</a></li>
+                    <li><a href="index.html#skills" data-en="Skills" data-ar="المهارات">Skills</a></li>
+                    <li><a href="index.html#portfolio" data-en="Portfolio" data-ar="المشاريع">Portfolio</a></li>
+                    <li><a href="gallery.html" class="active" data-en="Gallery" data-ar="معرض الأعمال">Gallery</a></li>
+                    <li><a href="index.html#contact" data-en="Contact" data-ar="اتصل بي">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-controls">
+                <button id="theme-toggle" class="toggle-btn">
+                    <i class="fas fa-moon"></i>
+                    <i class="fas fa-sun"></i>
+                </button>
+                <button id="language-toggle" class="toggle-btn">
+                    <span data-en="AR" data-ar="EN">AR</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Gallery Section -->
+    <section class="gallery-section section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-en="Photo Gallery" data-ar="معرض الصور">Photo Gallery</h2>
+            </div>
+            
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all" data-en="All" data-ar="الكل">All</button>
+                <button class="filter-btn" data-filter="data-center" data-en="Data Centers" data-ar="مراكز البيانات">Data Centers</button>
+                <button class="filter-btn" data-filter="smart-home" data-en="Smart Homes" data-ar="أنظمة البيوت الذكية">Smart Homes</button>
+                <button class="filter-btn" data-filter="wiring" data-en="Wiring & Finishing" data-ar="تأسيس وتشطيب كهرباء">Wiring & Finishing</button>
+            </div>
+            
+            <div style="height: 15px;"></div> <!-- إضافة مسافة بين الفلاتر والمحتوى -->
+            <div class="gallery-grid">
+                <!-- Data Centers images & video -->
+                <div class="gallery-item" data-category="data-center">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/Data Centers1.jpg" alt="Data Centers1" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="data-center">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/Data Centers2.jpg" alt="Data Centers2" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="data-center">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/Data Centers3.jpg" alt="Data Centers3" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="data-center">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/Data Centers4.jpg" alt="Data Centers4" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="data-center">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/Data Centers5.jpg" alt="Data Centers5" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="data-center">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/Data Centers6.jpg" alt="Data Centers6" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="data-center">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/Data Centers1.jpeg" alt="Data Centers1jpeg" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="data-center">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/Data Centers2.jpeg" alt="Data Centers2jpeg" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item video-item" data-category="data-center">
+                    <div class="gallery-item-inner">
+                        <video src="torky/VED/Data Centers.mp4" controls class="gallery-img" style="width:100%;height:200px;"></video>
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <!-- Smart Homes video & some All images -->
+                <div class="gallery-item video-item" data-category="smart-home">
+                    <div class="gallery-item-inner">
+                        <video src="torky/VED/Smart Homes.mp4" controls class="gallery-img" style="width:100%;height:200px;"></video>
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="smart-home">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All1.jpg" alt="All1" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="smart-home">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All2.jpg" alt="All2" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="smart-home">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All3.jpg" alt="All3" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <!-- Wiring & Finishing (All* images) -->
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All4.jpg" alt="All4" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All5.jpg" alt="All5" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All6.jpg" alt="All6" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All7.jpg" alt="All7" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All8.jpg" alt="All8" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All9.jpg" alt="All9" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <!-- Added remaining All* images and profile image into the Wiring & Finishing category -->
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All10.jpg" alt="All10" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All11.jpg" alt="All11" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All12.jpg" alt="All12" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All13.jpg" alt="All13" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All14.jpg" alt="All14" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All15.jpg" alt="All15" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All16.jpg" alt="All16" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All17.jpg" alt="All17" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All18.jpg" alt="All18" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <!-- both All19.jpg and All19.jpeg exist; include both -->
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All19.jpg" alt="All19.jpg" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All19.jpeg" alt="All19.jpeg" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <!-- include duplicates with both .jpg and .jpeg where present -->
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All20.jpg" alt="All20.jpg" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All20.jpeg" alt="All20.jpeg" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All21.jpg" alt="All21.jpg" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All21.jpeg" alt="All21.jpeg" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All22.jpg" alt="All22.jpg" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All22.jpeg" alt="All22.jpeg" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <!-- single-extension jpeg files -->
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All23.jpeg" alt="All23" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All24.jpeg" alt="All24" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All25.jpeg" alt="All25" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All26.jpeg" alt="All26" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All27.jpeg" alt="All27" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All28.jpeg" alt="All28" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All29.jpeg" alt="All29" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All30.jpeg" alt="All30" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All31.jpeg" alt="All31" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All32.jpeg" alt="All32" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All33.jpeg" alt="All33" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All34.jpeg" alt="All34" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All35.jpeg" alt="All35" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All36.jpeg" alt="All36" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All37.jpeg" alt="All37" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All38.jpeg" alt="All38" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All39.jpeg" alt="All39" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All40.jpeg" alt="All40" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All41.jpeg" alt="All41" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All42.jpeg" alt="All42" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="wiring">
+                    <div class="gallery-item-inner">
+                        <img src="torky/IMG/All43.jpeg" alt="All43" class="gallery-img">
+                        <div class="gallery-overlay"><i class="project-icon fas fa-bolt"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="contact-details">
+                <p><span data-en="Email:" data-ar="البريد الإلكتروني:">Email:</span> <a href="mailto:mahemed006@gmail.com">mahemed006@gmail.com</a></p>
+                <p><span data-en="Phone (Egypt):" data-ar="الهاتف (مصر):">Phone (Egypt):</span> <a href="tel:+201062509610">+201062509610</a></p>                
+                <p><span data-en="Phone (UAE):" data-ar="الهاتف (الإمارات):">Phone (UAE):</span> <a href="tel:+9710501479081">+9710501479081</a></p>
+            </div>
+            <p data-en="&copy; 2023 Hamada Ibrahim. All rights reserved." data-ar="&copy; 2023 حماده إبراهيم. جميع الحقوق محفوظة.">&copy; 2023 Hamada Ibrahim. All rights reserved.</p>
+            <p class="developer-signature">Designed & Developed by <a href="https://github.com/ZoroCRE" target="_blank">ZoroCRE</a></p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close" aria-label="Close">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="lightbox-container">
+                <img id="lightbox-image" src="" alt="">
+                <div id="lightbox-video-container" class="lightbox-video-container">
+                    <!-- Video iframe will be inserted here via JavaScript -->
+                </div>
+            </div>
+            <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
